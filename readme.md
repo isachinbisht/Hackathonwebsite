@@ -33,7 +33,7 @@ Clone the repository and open the HTML file in a browser:
 ```bash
 git clone https://github.com/isachinbisht/Hackathonwebsite.git
 cd Hackathonwebsite
-open hacker-house-goa.html
+open index.html
 ```
 
 Or use a local static server:
@@ -42,13 +42,13 @@ Or use a local static server:
 python3 -m http.server 8000
 ```
 
-Then visit `http://localhost:8000/hacker-house-goa.html`.
+Then visit `http://localhost:8000/`.
 
 ## Project Structure
 
 ```text
 .
-├── hacker-house-goa.html  # Event landing page
+├── index.html             # Event landing page and Vercel entry point
 ├── Preview.png            # README preview image
 └── readme.md              # Project documentation
 ```
@@ -62,7 +62,7 @@ Then visit `http://localhost:8000/hacker-house-goa.html`.
 
 ## Customize
 
-The complete page is contained in `hacker-house-goa.html`.
+The complete page is contained in `index.html`.
 
 - Update event text in the HTML sections
 - Change the color palette from the `:root` CSS variables
